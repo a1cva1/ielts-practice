@@ -1,0 +1,722 @@
+[
+ {
+  "topic": "Tenses",
+  "question": "She ___ in Sylhet since 2020.",
+  "options": [
+   "lives",
+   "has lived",
+   "live",
+   "is live"
+  ],
+  "answer": 1,
+  "explanation": "Present perfect with 'since' for a period continuing to now."
+ },
+ {
+  "topic": "Tenses",
+  "question": "By the time we arrived, the film ___.",
+  "options": [
+   "already started",
+   "has already started",
+   "had already started",
+   "starts"
+  ],
+  "answer": 2,
+  "explanation": "Past perfect for the earlier of two past actions."
+ },
+ {
+  "topic": "Tenses",
+  "question": "Look at those clouds! It ___ rain.",
+  "options": [
+   "will",
+   "is going to",
+   "would",
+   "rains"
+  ],
+  "answer": 1,
+  "explanation": "'Going to' for a prediction based on present evidence."
+ },
+ {
+  "topic": "Tenses",
+  "question": "I ___ my homework when you called.",
+  "options": [
+   "do",
+   "was doing",
+   "have do",
+   "am do"
+  ],
+  "answer": 1,
+  "explanation": "Past continuous for an action in progress at a past moment."
+ },
+ {
+  "topic": "Tenses",
+  "question": "Water ___ at 100 degrees Celsius.",
+  "options": [
+   "boil",
+   "boils",
+   "is boil",
+   "boiling"
+  ],
+  "answer": 1,
+  "explanation": "Present simple for scientific facts."
+ },
+ {
+  "topic": "Tenses",
+  "question": "By 2030, they ___ the new bridge.",
+  "options": [
+   "will build",
+   "will have built",
+   "build",
+   "built"
+  ],
+  "answer": 1,
+  "explanation": "Future perfect: completed before a future time."
+ },
+ {
+  "topic": "Tenses",
+  "question": "He ___ to the gym every morning.",
+  "options": [
+   "go",
+   "goes",
+   "going",
+   "gone"
+  ],
+  "answer": 1,
+  "explanation": "Present simple, third person singular adds -s."
+ },
+ {
+  "topic": "Tenses",
+  "question": "We ___ for the bus for twenty minutes before it came.",
+  "options": [
+   "wait",
+   "had been waiting",
+   "are waiting",
+   "waits"
+  ],
+  "answer": 1,
+  "explanation": "Past perfect continuous for duration before a past event."
+ },
+ {
+  "topic": "Tenses",
+  "question": "She ___ her keys yesterday.",
+  "options": [
+   "loses",
+   "has lose",
+   "lost",
+   "lose"
+  ],
+  "answer": 2,
+  "explanation": "Past simple with 'yesterday'."
+ },
+ {
+  "topic": "Tenses",
+  "question": "At this time tomorrow, I ___ to Dhaka.",
+  "options": [
+   "travel",
+   "will be travelling",
+   "travelled",
+   "travels"
+  ],
+  "answer": 1,
+  "explanation": "Future continuous for an action in progress at a future moment."
+ },
+ {
+  "topic": "Passive Voice",
+  "question": "The report ___ by the committee last week.",
+  "options": [
+   "wrote",
+   "was written",
+   "writes",
+   "is write"
+  ],
+  "answer": 1,
+  "explanation": "Past passive: was + past participle."
+ },
+ {
+  "topic": "Passive Voice",
+  "question": "English ___ in many countries.",
+  "options": [
+   "speaks",
+   "is spoken",
+   "speak",
+   "speaking"
+  ],
+  "answer": 1,
+  "explanation": "Present passive: is + past participle."
+ },
+ {
+  "topic": "Passive Voice",
+  "question": "The new hospital ___ next year.",
+  "options": [
+   "will open",
+   "will be opened",
+   "opens",
+   "opened"
+  ],
+  "answer": 1,
+  "explanation": "Future passive: will be + past participle."
+ },
+ {
+  "topic": "Passive Voice",
+  "question": "These cars ___ in Japan.",
+  "options": [
+   "make",
+   "makes",
+   "are made",
+   "making"
+  ],
+  "answer": 2,
+  "explanation": "Present passive with plural subject."
+ },
+ {
+  "topic": "Passive Voice",
+  "question": "The thief ___ by the police.",
+  "options": [
+   "caught",
+   "was caught",
+   "catches",
+   "catch"
+  ],
+  "answer": 1,
+  "explanation": "Past passive."
+ },
+ {
+  "topic": "Passive Voice",
+  "question": "Homework must ___ every day.",
+  "options": [
+   "do",
+   "be done",
+   "does",
+   "doing"
+  ],
+  "answer": 1,
+  "explanation": "Modal passive: must be + past participle."
+ },
+ {
+  "topic": "Conditionals",
+  "question": "If it rains tomorrow, we ___ at home.",
+  "options": [
+   "stay",
+   "will stay",
+   "stayed",
+   "would stay"
+  ],
+  "answer": 1,
+  "explanation": "First conditional: if + present, will + verb."
+ },
+ {
+  "topic": "Conditionals",
+  "question": "If I ___ rich, I would travel the world.",
+  "options": [
+   "am",
+   "was",
+   "were",
+   "be"
+  ],
+  "answer": 2,
+  "explanation": "Second conditional uses 'were' for unreal present."
+ },
+ {
+  "topic": "Conditionals",
+  "question": "If you had studied, you ___ the exam.",
+  "options": [
+   "pass",
+   "would pass",
+   "would have passed",
+   "will pass"
+  ],
+  "answer": 2,
+  "explanation": "Third conditional: would have + past participle."
+ },
+ {
+  "topic": "Conditionals",
+  "question": "If you heat ice, it ___.",
+  "options": [
+   "melts",
+   "would melt",
+   "will melted",
+   "melt"
+  ],
+  "answer": 0,
+  "explanation": "Zero conditional for general truths."
+ },
+ {
+  "topic": "Conditionals",
+  "question": "Unless you hurry, you ___ late.",
+  "options": [
+   "will be",
+   "would be",
+   "are be",
+   "be"
+  ],
+  "answer": 0,
+  "explanation": "'Unless' = if not; first conditional result."
+ },
+ {
+  "topic": "Conditionals",
+  "question": "If she ___ earlier, she would not have missed the train.",
+  "options": [
+   "leaves",
+   "had left",
+   "leave",
+   "will leave"
+  ],
+  "answer": 1,
+  "explanation": "Third conditional: if + past perfect."
+ },
+ {
+  "topic": "Relative Clauses",
+  "question": "The man ___ called you is my uncle.",
+  "options": [
+   "which",
+   "who",
+   "whom book",
+   "whose"
+  ],
+  "answer": 1,
+  "explanation": "'Who' for a person as subject."
+ },
+ {
+  "topic": "Relative Clauses",
+  "question": "This is the book ___ I bought yesterday.",
+  "options": [
+   "who",
+   "which",
+   "whose",
+   "whom"
+  ],
+  "answer": 1,
+  "explanation": "'Which' (or that) for a thing as object."
+ },
+ {
+  "topic": "Relative Clauses",
+  "question": "The girl ___ bag was stolen cried.",
+  "options": [
+   "who",
+   "which",
+   "whose",
+   "whom"
+  ],
+  "answer": 2,
+  "explanation": "'Whose' shows possession."
+ },
+ {
+  "topic": "Relative Clauses",
+  "question": "Dhaka, ___ is the capital, is very crowded.",
+  "options": [
+   "which",
+   "that",
+   "who",
+   "whose"
+  ],
+  "answer": 0,
+  "explanation": "Non-defining clause uses 'which', not 'that'."
+ },
+ {
+  "topic": "Relative Clauses",
+  "question": "The house ___ we live is old.",
+  "options": [
+   "which",
+   "where",
+   "who",
+   "whose"
+  ],
+  "answer": 1,
+  "explanation": "'Where' for a place."
+ },
+ {
+  "topic": "Relative Clauses",
+  "question": "He is the teacher ___ I told you about.",
+  "options": [
+   "which",
+   "whose",
+   "whom",
+   "where"
+  ],
+  "answer": 2,
+  "explanation": "'Whom' for a person as object (formal)."
+ },
+ {
+  "topic": "Articles",
+  "question": "She is ___ honest person.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "answer": 1,
+  "explanation": "'An' before a vowel sound; 'honest' starts with a vowel sound."
+ },
+ {
+  "topic": "Articles",
+  "question": "___ sun rises in the east.",
+  "options": [
+   "A",
+   "An",
+   "The",
+   "No article"
+  ],
+  "answer": 2,
+  "explanation": "Unique things take 'the'."
+ },
+ {
+  "topic": "Articles",
+  "question": "He plays ___ football every Friday.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "answer": 3,
+  "explanation": "Sports take no article."
+ },
+ {
+  "topic": "Articles",
+  "question": "I saw ___ movie last night. ___ movie was excellent.",
+  "options": [
+   "a / The",
+   "the / A",
+   "an / The",
+   "a / A"
+  ],
+  "answer": 0,
+  "explanation": "First mention 'a', second mention 'the'."
+ },
+ {
+  "topic": "Articles",
+  "question": "She wants to be ___ engineer.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "no article"
+  ],
+  "answer": 1,
+  "explanation": "'An' before a vowel sound."
+ },
+ {
+  "topic": "Articles",
+  "question": "___ water is essential for life.",
+  "options": [
+   "A",
+   "The",
+   "An",
+   "No article"
+  ],
+  "answer": 3,
+  "explanation": "Uncountable nouns in general take no article."
+ },
+ {
+  "topic": "Prepositions",
+  "question": "She is good ___ mathematics.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "for"
+  ],
+  "answer": 1,
+  "explanation": "'Good at' a subject or skill."
+ },
+ {
+  "topic": "Prepositions",
+  "question": "The meeting is ___ Monday.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "by"
+  ],
+  "answer": 2,
+  "explanation": "'On' with days of the week."
+ },
+ {
+  "topic": "Prepositions",
+  "question": "He arrived ___ the airport at noon.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": 1,
+  "explanation": "'At' for a specific point/place like an airport."
+ },
+ {
+  "topic": "Prepositions",
+  "question": "She has lived here ___ 2019.",
+  "options": [
+   "for",
+   "since",
+   "from",
+   "until"
+  ],
+  "answer": 1,
+  "explanation": "'Since' with a starting point in time."
+ },
+ {
+  "topic": "Prepositions",
+  "question": "I am interested ___ history.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "for"
+  ],
+  "answer": 2,
+  "explanation": "'Interested in'."
+ },
+ {
+  "topic": "Prepositions",
+  "question": "The cat is hiding ___ the table.",
+  "options": [
+   "under",
+   "between",
+   "among",
+   "through"
+  ],
+  "answer": 0,
+  "explanation": "'Under' = below something."
+ },
+ {
+  "topic": "Subject-Verb Agreement",
+  "question": "The list of items ___ on the desk.",
+  "options": [
+   "are",
+   "is",
+   "were",
+   "have"
+  ],
+  "answer": 1,
+  "explanation": "Subject is 'list' (singular)."
+ },
+ {
+  "topic": "Subject-Verb Agreement",
+  "question": "Neither of the answers ___ correct.",
+  "options": [
+   "are",
+   "were",
+   "is",
+   "have"
+  ],
+  "answer": 2,
+  "explanation": "'Neither of' takes a singular verb in formal English."
+ },
+ {
+  "topic": "Subject-Verb Agreement",
+  "question": "The students, as well as the teacher, ___ present.",
+  "options": [
+   "was",
+   "were",
+   "is",
+   "has"
+  ],
+  "answer": 1,
+  "explanation": "'As well as' does not change the plural subject."
+ },
+ {
+  "topic": "Subject-Verb Agreement",
+  "question": "Everyone ___ a chance to speak.",
+  "options": [
+   "have",
+   "has",
+   "are",
+   "were"
+  ],
+  "answer": 1,
+  "explanation": "'Everyone' is singular."
+ },
+ {
+  "topic": "Subject-Verb Agreement",
+  "question": "Ten kilometres ___ a long distance.",
+  "options": [
+   "are",
+   "is",
+   "were",
+   "have"
+  ],
+  "answer": 1,
+  "explanation": "A measured distance is treated as one unit."
+ },
+ {
+  "topic": "Subject-Verb Agreement",
+  "question": "My brother and sister ___ in London.",
+  "options": [
+   "lives",
+   "live",
+   "is live",
+   "has"
+  ],
+  "answer": 1,
+  "explanation": "Two subjects joined by 'and' take a plural verb."
+ },
+ {
+  "topic": "Modal Verbs",
+  "question": "You ___ smoke in the hospital. It is forbidden.",
+  "options": [
+   "mustn't",
+   "needn't",
+   "might not",
+   "wouldn't"
+  ],
+  "answer": 0,
+  "explanation": "'Mustn't' = prohibition."
+ },
+ {
+  "topic": "Modal Verbs",
+  "question": "She ___ speak three languages.",
+  "options": [
+   "can",
+   "cans",
+   "to can",
+   "canning"
+  ],
+  "answer": 0,
+  "explanation": "'Can' for ability."
+ },
+ {
+  "topic": "Modal Verbs",
+  "question": "___ you like some tea?",
+  "options": [
+   "Would",
+   "Will to",
+   "Shall to",
+   "Must"
+  ],
+  "answer": 0,
+  "explanation": "'Would you like' is a polite offer."
+ },
+ {
+  "topic": "Modal Verbs",
+  "question": "He ___ be at home; the lights are on.",
+  "options": [
+   "must",
+   "mustn't",
+   "can't",
+   "needn't"
+  ],
+  "answer": 0,
+  "explanation": "'Must' for a logical conclusion."
+ },
+ {
+  "topic": "Comparatives",
+  "question": "This book is ___ than that one.",
+  "options": [
+   "more interesting",
+   "most interesting",
+   "interestinger",
+   "interest"
+  ],
+  "answer": 0,
+  "explanation": "Long adjectives use 'more ... than'."
+ },
+ {
+  "topic": "Comparatives",
+  "question": "She is the ___ student in the class.",
+  "options": [
+   "good",
+   "better",
+   "best",
+   "more good"
+  ],
+  "answer": 2,
+  "explanation": "Superlative of 'good' is 'best'."
+ },
+ {
+  "topic": "Comparatives",
+  "question": "Today is ___ than yesterday.",
+  "options": [
+   "hot",
+   "hotter",
+   "hottest",
+   "more hot"
+  ],
+  "answer": 1,
+  "explanation": "Short adjective comparative doubles the consonant: hotter."
+ },
+ {
+  "topic": "Comparatives",
+  "question": "The ___ you practise, the better you become.",
+  "options": [
+   "more",
+   "most",
+   "much",
+   "many"
+  ],
+  "answer": 0,
+  "explanation": "'The more ..., the better ...' structure."
+ },
+ {
+  "topic": "Reported Speech",
+  "question": "He said, 'I am tired.' He said that he ___ tired.",
+  "options": [
+   "is",
+   "was",
+   "am",
+   "be"
+  ],
+  "answer": 1,
+  "explanation": "Reported speech shifts present to past."
+ },
+ {
+  "topic": "Reported Speech",
+  "question": "She asked me where I ___.",
+  "options": [
+   "live",
+   "lived",
+   "lives",
+   "living"
+  ],
+  "answer": 1,
+  "explanation": "Reported question: past tense, statement word order."
+ },
+ {
+  "topic": "Gerund & Infinitive",
+  "question": "I enjoy ___ books in the evening.",
+  "options": [
+   "read",
+   "to read",
+   "reading",
+   "reads"
+  ],
+  "answer": 2,
+  "explanation": "'Enjoy' is followed by a gerund."
+ },
+ {
+  "topic": "Gerund & Infinitive",
+  "question": "She decided ___ abroad.",
+  "options": [
+   "study",
+   "to study",
+   "studying",
+   "studies"
+  ],
+  "answer": 1,
+  "explanation": "'Decide' is followed by to + infinitive."
+ },
+ {
+  "topic": "Gerund & Infinitive",
+  "question": "He avoided ___ the question.",
+  "options": [
+   "answer",
+   "to answer",
+   "answering",
+   "answers"
+  ],
+  "answer": 2,
+  "explanation": "'Avoid' is followed by a gerund."
+ },
+ {
+  "topic": "Word Order",
+  "question": "She speaks English ___.",
+  "options": [
+   "very well",
+   "well very",
+   "very good",
+   "good very"
+  ],
+  "answer": 0,
+  "explanation": "Adverb phrase 'very well' after the verb/object."
+ }
+]
