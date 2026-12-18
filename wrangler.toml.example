@@ -1,0 +1,12 @@
+# Optional: only needed for local development with Wrangler, or CLI deploys.
+# If you deploy from the Cloudflare dashboard (Connect to Git), you do NOT
+# need this file — set the DB binding and SESSION_SECRET in the dashboard
+# instead (see README). To use it: copy to wrangler.toml and fill in the id.
+name = "ielts-practice"
+pages_build_output_dir = "."
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ielts-practice-db"
+database_id = "PASTE-YOUR-D1-DATABASE-ID-HERE"
