@@ -675,17 +675,26 @@ async function finishExam(timedOut) {
 }
 
 function reviewHtml(answers) {
-  return answers.map((a, i) => {
+  const rightCount = answers.filter((a) => a.selected === a.answer).length;
+  const wrongCount = answers.length - rightCount;
+  const summary = `<div class="review-summary">
+      <span class="sum right">${rightCount} correct</span>
+      <span class="sum missed">${wrongCount} wrong</span>
+    </div>`;
+  return summary + answers.map((a, i) => {
     const right = a.selected === a.answer;
-    return `<div class="q-card">
+    return `<div class="q-card ${right ? "is-correct" : "is-wrong"}">
       <p class="q-text">${i + 1}. ${esc(a.question)}
         <span class="badge ${right ? "badge-green" : "badge-rose"}">${right ? "Correct" : "Wrong"}</span>
         ${a.topic ? `<span class="badge badge-amber">${esc(a.topic)}</span>` : ""}</p>
       ${a.options.map((opt, oi) => `
         <div class="opt ${oi === a.answer ? "correct" : oi === a.selected ? "wrong" : ""}" style="cursor:default">
           <span class="letter">${"ABCD"[oi]}</span> ${esc(opt)}
-          ${oi === a.answer ? " — correct answer" : oi === a.selected ? " — your answer" : ""}
+          ${oi === a.answer ? `<span class="mark">Correct answer</span>`
+            : oi === a.selected ? `<span class="mark">Your answer — wrong</span>` : ""}
         </div>`).join("")}
+      ${a.selected === null || a.selected === undefined
+        ? `<p class="no-answer">You did not answer this question.</p>` : ""}
       ${a.explanation ? `<p class="muted" style="margin:6px 0 0">${esc(a.explanation)}</p>` : ""}
     </div>`;
   }).join("");
